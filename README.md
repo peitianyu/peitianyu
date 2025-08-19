@@ -10,7 +10,7 @@ Hi, I'm Pei tianyu from SuZhou. Now working as a SLAM algorithm engineer for a s
 
 - &nbsp; Building many easy-to-use frameworks
   - &nbsp; [bt_tree](https://github.com/peitianyu/bt_tree) : A demo that facilitates the understanding of what the concept of a bt-tree is, I'll be implementing a scripting language specifically for this part later on. Make it look elegant and easy to use.
-  - &nbsp; [c++ test template](https://github.com/peitianyu/test_example) / [ c test template](https://github.com/peitianyu/c_tests) : Easy and simple to run compiled test unit programs
+  - &nbsp; [c++ test template](https://github.com/peitianyu/test_example) / [new_test_platform](https://github.com/peitianyu/new_test_platform) / [ c test template](https://github.com/peitianyu/c_tests) : Easy and simple to run compiled test unit programs
   - &nbsp; [post](https://github.com/peitianyu/post) : Constantly updated study notes
 - &nbsp; Self-implemented SLAM framework
   - &nbsp; [my_own_vo](https://github.com/peitianyu/my_own_vo) : Covers a simple implementation of binocular localization and a simple implementation of soft2, which uses its own [graph optimization library](https://github.com/peitianyu/factor_graph).
