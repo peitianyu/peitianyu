@@ -31,17 +31,18 @@
 | [**VGICP_SLAM**](https://github.com/peitianyu/VGICP_SLAM) | 纯 LiDAR 的 VGICP SLAM：体素分布地图 + 回环 + 位姿图优化，KITTI seq00 可复现 |
 | [**factor_graph**](https://github.com/peitianyu/factor_graph) ![stars](https://img.shields.io/github/stars/peitianyu/factor_graph?style=flat&label=%E2%98%85) | 轻量 C++ 因子图优化库，模板化的 variable / factor，方便自己造因子 |
 | [**TODO**](https://github.com/peitianyu/TODO) | Todo+ 便签：单文件 exe、无账号无云，数据就是一堆 Markdown 文件 |
+| [**mini-3dgs-px**](https://github.com/peitianyu/mini-3dgs-px) | ~1000 行纯 C 的像素风 3DGS：SDF 雕刻 → 高斯 splat → EWA 渲染 → 索引色 PNG，零依赖 tcc 编译 |
 
 ## 📚 全部项目 / All Repositories
 
-> 41 个公开项目，按 **SLAM · 工具框架 · 嵌入式 · GUI · 笔记** 分类。点标题跳转 👇
+> 42 个公开项目，按 **SLAM · 工具框架 · 嵌入式 · GUI · 笔记** 分类。点标题跳转 👇
 
 | 分类 | 关键词 | 数量 |
 | --- | --- | :--: |
 | [🧭 SLAM](#-slam) | 激光 / 视觉 SLAM · 传感器融合 · 优化 · 规划 | 9 |
 | [🧰 工具框架](#-工具框架--tools--frameworks) | 编辑器 · 测试平台 · 日志 · 编译器 · 行为树 | 15 |
 | [🔌 嵌入式](#-嵌入式--embedded) | C51 / C251 / 8051 工具链 · STC 固件 | 6 |
-| [🖼️ GUI](#-gui) | 2D 绘图 · 终端 UI · TUI 浏览器 · 原理图工具 | 6 |
+| [🖼️ GUI](#-gui) | 2D 绘图 · 3DGS 渲染 · 终端 UI · TUI 浏览器 · 原理图工具 | 7 |
 | [📝 笔记](#-笔记--notes) | 学习笔记 · 论文合集 · 博客 | 5 |
 
 ### 🧭 SLAM
@@ -99,6 +100,7 @@
 | [html_tui](https://github.com/peitianyu/html_tui) | C | ![s](https://img.shields.io/github/stars/peitianyu/html_tui?style=flat&label=%E2%98%85) | 终端里的迷你浏览器：渲染 HTML + CSS 并支持焦点 / 点击 / 输入 |
 | [tui](https://github.com/peitianyu/tui) | C | ![s](https://img.shields.io/github/stars/peitianyu/tui?style=flat&label=%E2%98%85) | 基于 microui 的终端日志查看器 |
 | [sch_draw](https://github.com/peitianyu/sch_draw) | C | ![s](https://img.shields.io/github/stars/peitianyu/sch_draw?style=flat&label=%E2%98%85) | 纯 C 原理图设计工具：自研文本格式、TUI 交互、网表提取 |
+| [mini-3dgs-px](https://github.com/peitianyu/mini-3dgs-px) | C | ![s](https://img.shields.io/github/stars/peitianyu/mini-3dgs-px?style=flat&label=%E2%98%85) | 极简像素风 3DGS：SDF 雕刻 → 高斯 splat → EWA 渲染 → 索引色 PNG，零依赖 tcc 编译 |
 
 ### 📝 笔记 / Notes
 
