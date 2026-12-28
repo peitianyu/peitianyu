@@ -35,11 +35,11 @@
 
 ## 📚 全部项目 / All Repositories
 
-> 43 个公开项目，按 **SLAM · 工具框架 · 嵌入式 · GUI · 笔记** 分类。点标题跳转 👇
+> 44 个公开项目，按 **SLAM · 工具框架 · 嵌入式 · GUI · 笔记** 分类。点标题跳转 👇
 
 | 分类 | 关键词 | 数量 |
 | --- | --- | :--: |
-| [🧭 SLAM](#-slam) | 激光 / 视觉 SLAM · 传感器融合 · 优化 · 规划 | 10 |
+| [🧭 SLAM](#-slam) | 激光 / 视觉 SLAM · 传感器融合 · 优化 · 规划 | 11 |
 | [🧰 工具框架](#-工具框架--tools--frameworks) | 编辑器 · 测试平台 · 日志 · 编译器 · 行为树 | 15 |
 | [🔌 嵌入式](#-嵌入式--embedded) | C51 / C251 / 8051 工具链 · STC 固件 | 6 |
 | [🖼️ GUI](#-gui) | 2D 绘图 · 3DGS 渲染 · 终端 UI · TUI 浏览器 · 原理图工具 | 7 |
@@ -50,6 +50,7 @@
 | 项目 | 语言 | ⭐ | 简介 |
 | --- | :--: | :--: | --- |
 | [my_own_vins](https://github.com/peitianyu/my_own_vins) | C++ | ![s](https://img.shields.io/github/stars/peitianyu/my_own_vins?style=flat&label=%E2%98%85) | 从零重构 VINS-Fusion 的视觉惯性里程计：纯 Eigen 的 core（零 ROS / OpenCV）+ 手写 LM 优化器 + 滑窗因子图与边缘化 |
+| [soft2](https://github.com/peitianyu/soft2) | C++ | ![s](https://img.shields.io/github/stars/peitianyu/soft2?style=flat&label=%E2%98%85) | SOFT2 双目视觉里程计从零实现：纯 Eigen 核心（零 ROS / OpenCV）+ MHPC 透视矫正匹配 + 迭代本质矩阵 + 尺度/右目外参联合估计 + 地面平面 + 极线 BA，附 imgui 可视化 Lab |
 | [lite_slam](https://github.com/peitianyu/lite_slam) | C++ | ![s](https://img.shields.io/github/stars/peitianyu/lite_slam?style=flat&label=%E2%98%85) | 从零实现的 2D 激光 SLAM，只依赖 Eigen（OpenCV 仅用于显示） |
 | [VGICP_SLAM](https://github.com/peitianyu/VGICP_SLAM) | C | ![s](https://img.shields.io/github/stars/peitianyu/VGICP_SLAM?style=flat&label=%E2%98%85) | 纯 LiDAR VGICP SLAM：稠密体素地图 + 回环验证 + 6x6 块稀疏 Cholesky 位姿图 |
 | [tt_3d_slam](https://github.com/peitianyu/tt_3d_slam) | C++ | ![s](https://img.shields.io/github/stars/peitianyu/tt_3d_slam?style=flat&label=%E2%98%85) | 自研 3D 激光 SLAM 框架（PCL + Eigen + OpenCV） |
